@@ -1,0 +1,136 @@
+{
+  "format": "dark-savior-translation-build-v2",
+  "source": "work/extracted/original",
+  "output": "temp/extracted/translated-full-cd-dram",
+  "program004": "D_SAVIOR/PROGRAM.004",
+  "program506": {
+    "path": "D_SAVIOR/PROGRAM.506",
+    "translation": "work/translation/program5xx/PROGRAM.506.txt",
+    "proofread_map": "work/fonts/proofread/program-506/glyphs.csv",
+    "font": "work/fonts/WenQuanYiBitmapSong16px.ttf",
+    "font_size": 16,
+    "threshold": 1,
+    "baseline_y": 13,
+    "map_output": "work/fonts/program506-effective-glyph-map.csv",
+    "assignments_output": "work/fonts/program506-assignments.csv"
+  },
+  "program439": {
+    "path": "D_SAVIOR/PROGRAM.439",
+    "translation": "work/translation/program439/PROGRAM.439.txt",
+    "proofread_map": "work/fonts/proofread/program-439/glyphs.csv",
+    "font": "work/fonts/ZLabsRoundPix_16px_M_CN.ttf",
+    "font_size": 16,
+    "threshold": 128,
+    "baseline_y": 13,
+    "map_output": "work/fonts/program439-effective-glyph-map.csv",
+    "assignments_output": "work/fonts/program439-assignments.csv"
+  },
+  "image_assets": {
+    "original": "work/imageori",
+    "edited": "work/imageedit"
+  },
+  "program004_names": {
+    "translation": "work/translation/program004-names.txt",
+    "metadata": "work/text/program004-names.json"
+  },
+  "program004_items": {
+    "translation": "work/translation/program004-items.txt",
+    "metadata": "work/text/program004-names.json",
+    "font01_intermediates": {
+      "output_dir": "work/fonts",
+      "base_map": "work/fonts/proofread/font-01/glyphs.csv",
+      "token_order": "frequency"
+    },
+    "font": {
+      "font": "work/fonts/fusion-pixel-10px-monospaced-zh_hans.ttf",
+      "font_size": 10,
+      "threshold": 128,
+      "pixel_font": true
+    }
+  },
+  "program004_direct_text": {
+    "catalog": "work/text/program004-direct-text.txt",
+    "translation": "work/translation/program004-direct-text.txt"
+  },
+  "program004_codec": "extended_variable",
+  "program004_extension": {
+    "state_count": "0x800",
+    "last_token": "0x7FF",
+    "value_bits": 11
+  },
+  "font00_intermediates": {
+    "output_dir": "work/fonts",
+    "base_map": "work/fonts/proofread/font-00/glyphs.csv",
+    "last_token": "0x7FF",
+    "token_order": "frequency",
+    "use_for_build": true,
+    "low_token_translations": [
+      "work/translation/program004-names.txt"
+    ],
+    "translations": [
+      "work/translation/program5xx/PROGRAM.507.txt",
+      "work/translation/program5xx/PROGRAM.508.txt",
+      "work/translation/program5xx/PROGRAM.509.txt",
+      "work/translation/program5xx/PROGRAM.517.txt",
+      "work/translation/program004-names.txt",
+      "work/translation/program004-items.txt",
+      "work/translation/program004-direct-text.txt"
+    ]
+  },
+  "auto_glyphs": {
+    "base_map": "work/fonts/proofread/font-00/glyphs.csv",
+    "assignments": "work/fonts/font00-assignments.csv"
+  },
+  "glyph_map": "work/fonts/effective-glyph-map.csv",
+  "font": {
+    "font": "work/fonts/ZLabsPixel_12px_M_CN.ttf",
+    "assignments": "work/fonts/font00-assignments.csv",
+    "font_size": 12,
+    "threshold": 128,
+    "pixel_font": true
+  },
+  "dram_font": {
+    "missing_dram_warning": true,
+    "base": "0x22400000",
+    "data_offset": "0x100",
+    "source_mode": "cd_file",
+    "cd_file": "ZZCN/ZZCN.BIN",
+    "cd_codebook_offset": "0x10000",
+    "code_storage": "program004_safe",
+    "codebook_storage": "dram_mirror"
+  },
+  "selector_dram": {
+    "enabled": true,
+    "resources": [
+      "D_SAVIOR/PROGRAM.507",
+      "D_SAVIOR/PROGRAM.508",
+      "D_SAVIOR/PROGRAM.509",
+      "D_SAVIOR/PROGRAM.517"
+    ],
+    "alignment": "0x4"
+  },
+  "preserve_controls": false,
+  "reencode_codebook_resources": false,
+  "selector_relocation": {
+    "enabled": false,
+    "allow_grow": false
+  },
+  "resources": [
+    {
+      "path": "D_SAVIOR/PROGRAM.507",
+      "candidate": "work/translation/program5xx/PROGRAM.507.txt"
+    },
+    {
+      "path": "D_SAVIOR/PROGRAM.508",
+      "candidate": "work/translation/program5xx/PROGRAM.508.txt"
+    },
+    {
+      "path": "D_SAVIOR/PROGRAM.509",
+      "candidate": "work/translation/program5xx/PROGRAM.509.txt"
+    },
+    {
+      "path": "D_SAVIOR/PROGRAM.517",
+      "candidate": "work/translation/program5xx/PROGRAM.517.txt"
+    }
+  ]
+}

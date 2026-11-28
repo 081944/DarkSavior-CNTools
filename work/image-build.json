@@ -1,0 +1,10 @@
+{
+  "format": "dark-savior-translation-build-v2",
+  "source": "work/extracted/original",
+  "output": "temp/extracted/translated-generic-images",
+  "resources": [],
+  "generic_image_assets": {
+    "original": "work/imageori",
+    "edited": "work/imageedit"
+  }
+}

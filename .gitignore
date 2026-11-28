@@ -1,0 +1,83 @@
+# Default deny: only project sources and maintained translation inputs belong
+# in Git. Ignore rules cannot remove source columns inside bilingual TXT files.
+*
+
+# Project entry points and documentation.
+!/.gitignore
+!/AGENTS.md
+!/README.md
+!/requirements.txt
+!/build_translation.bat
+!/export_resources.bat
+!/check_image_edits.bat
+!/docs/
+!/docs/**/
+!/docs/**/*.md
+
+# Tool sources and tests; no bundled executables or local debug state.
+!/tools/
+!/tools/**/
+!/tools/**/*.py
+!/tools/**/*.ps1
+!/tools/**/*.json
+!/tools/**/*.md
+/tools/debug/*
+!/tools/debug/launch_ymir_project.ps1
+/tools/vendor/
+/tools/python/
+/tools/runtime/
+/tools/archive/
+/tools/temp/
+/tools/test/
+/tools/tests/*
+!/tools/tests/test_cd_dram_compat.py
+
+
+# Maintained translations, terminology, and edited PNG overrides.
+!/work/
+!/work/translation/
+!/work/translation/**/
+!/work/translation/**/*.txt
+!/work/imageedit/
+!/work/imageedit/**/
+!/work/imageedit/**/*.png
+!/work/imageedit/**/README.md
+
+# Build configuration and manually proofread character maps (no glyph pixels).
+!/work/manifests/
+!/work/manifests/translated-full-cd-dram.json
+!/work/image-build.json
+!/work/fonts/
+!/work/fonts/proofread/
+!/work/fonts/proofread/**/
+!/work/fonts/proofread/**/glyphs.csv
+!/work/fonts/proofread/**/glyphs.tsv
+!/work/fonts/proofread/**/README.md
+
+# Original discs, extracted game content, exports, and generated artifacts.
+/input/
+/output/
+/temp/
+/work/extracted/
+/work/text/
+/work/imageori/
+/work/fonts/original/
+/work/staging/
+/work/build/
+
+# Local fonts and extracted glyph data stay local, including proofread previews.
+/work/fonts/**/*.ttf
+/work/fonts/**/*.otf
+/work/fonts/**/*.ttc
+/work/fonts/**/*.png
+/work/fonts/**/*.json
+
+# Interpreter/editor caches and temporary files, even in allowed directories.
+**/__pycache__/
+*.py[cod]
+*.log
+*.tmp
+*.bak
+*~
+Thumbs.db
+.DS_Store

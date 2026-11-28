@@ -1,0 +1,486 @@
+{
+  "format": "program004-source-rules-v1",
+  "source_sha256": "5990f0b041602e597bed2d3138918b16e889b5dc48678ab799d016e894162c44",
+  "direct": [
+    {
+      "name": "control-1FE16",
+      "header": "0x1fe16",
+      "columns": 24,
+      "rows": 12,
+      "order": "row-major",
+      "base": "control780",
+      "patches": [],
+      "calls": [
+        "A148 calls CCF8",
+        "A162..A174 copy attr8000, flag0"
+      ]
+    },
+    {
+      "name": "panel-A-upper-24EE8",
+      "header": "0x24ee8",
+      "columns": 12,
+      "rows": 12,
+      "order": "column-major",
+      "base": "panelA780",
+      "patches": [
+        [
+          11,
+          0,
+          1,
+          12,
+          "common740"
+        ],
+        [
+          1,
+          3,
+          5,
+          6,
+          "panelA790"
+        ]
+      ],
+      "calls": [
+        "A308 calls C6E8",
+        "A33E..A354 copy attr8000",
+        "A356..A374 column11 attr4000",
+        "A378..A39A rectangle(1,3,5,6) attr9000"
+      ]
+    },
+    {
+      "name": "panel-A-lower-258F2",
+      "header": "0x258f2",
+      "columns": 12,
+      "rows": 2,
+      "order": "column-major",
+      "base": "panelA780",
+      "patches": [
+        [
+          11,
+          0,
+          1,
+          2,
+          "common740"
+        ]
+      ],
+      "calls": [
+        "A3A0..A3B4 copy attr8000 at(0,12)",
+        "A3B6..A3D2 column11 attr4000"
+      ]
+    },
+    {
+      "name": "panel-B-right-24A74",
+      "header": "0x24a74",
+      "columns": 12,
+      "rows": 12,
+      "order": "column-major",
+      "base": "common740",
+      "patches": [
+        [
+          1,
+          0,
+          10,
+          12,
+          "panelB780"
+        ]
+      ],
+      "calls": [
+        "B442 calls C554",
+        "B448 calls C62C",
+        "B44E..B464 copy attr4000 at(12,0), flag1",
+        "B466..B486 object rectangle(13,0,10,12) attr8000"
+      ]
+    },
+    {
+      "name": "shared-25A54",
+      "header": "0x25a54",
+      "columns": 10,
+      "rows": 6,
+      "order": "column-major",
+      "base": "common740",
+      "patches": [],
+      "calls": [
+        "A3DC..A3F2 copy attr4000 at(13,3)",
+        "B48E..B4A2 copy attr4000 at(1,3)"
+      ]
+    },
+    {
+      "name": "jack-menu-2460A",
+      "header": "0x2460a",
+      "columns": 10,
+      "rows": 12,
+      "order": "column-major",
+      "base": "option780",
+      "patches": [],
+      "calls": [
+        "ACC8 -> CBFC source27DFE; C554 does not overwrite780",
+        "AD1E/AD30: source2460A, width10 height12, flag1, object origin(1,0)",
+        "AD4E..AD60: palette attribute8000"
+      ]
+    }
+  ],
+  "palettes": {
+    "common740": {
+      "offset": 163230,
+      "copy": {
+        "14": 4
+      },
+      "loader": "C554"
+    },
+    "control780": {
+      "offset": 164254,
+      "copy": {
+        "8": 7
+      },
+      "loader": "CCF8"
+    },
+    "panelA780": {
+      "offset": 164478,
+      "copy": {},
+      "loader": "C6E8"
+    },
+    "panelA790": {
+      "offset": 164510,
+      "copy": {},
+      "loader": "C6E8"
+    },
+    "panelB780": {
+      "offset": 163358,
+      "copy": {
+        "9": 8,
+        "14": 4
+      },
+      "loader": "C62C"
+    },
+    "save-active780": {
+      "offset": 164286,
+      "copy": {"8": 7},
+      "loader": "B684/BA44 -> B6A0 -> CCA4, then CC50 overwrites780/790; normal attr8000"
+    },
+    "battle-summary780": {
+      "offset": 164126,
+      "copy": {"4": 3},
+      "loader": "CB78(r4=0) -> CAB0: 2811E + 2*r4, 16 words, entry4=entry3"
+    },
+    "battle-start780": {
+      "offset": 164158,
+      "copy": {"4": 3},
+      "loader": "93A0 -> CB78(r4=0x10) -> CAB0: source2813E, entry4=entry3"
+    },
+    "battle-finish780": {
+      "offset": 164190,
+      "copy": {"4": 3},
+      "loader": "9542/95EA/9C06 -> CB78(r4=0x20) -> CAB0: source2815E, entry4=entry3"
+    },
+    "option780": {
+      "offset": 163326,
+      "copy": {
+        "14": 4
+      },
+      "set": {
+        "15": 32768
+      },
+      "loader": "ACC8/B1F4 -> CBFC"
+    }
+  },
+  "headers": {
+    "format": "program004-header-family-rules-v1",
+    "source_sha256": "5990f0b041602e597bed2d3138918b16e889b5dc48678ab799d016e894162c44",
+    "payload": {
+      "lzss_header": 156316,
+      "first_tile": 341,
+      "stride_tiles": 36,
+      "count": 8,
+      "columns": 12,
+      "rows": 3,
+      "order": "column-major",
+      "pixel_format": "4bpp-high-nibble-first"
+    },
+    "palettes": {
+      "border740": {
+        "offset": 163230,
+        "copy": {
+          "14": 4
+        }
+      },
+      "normal750": {
+        "offset": 164574,
+        "copy": {}
+      },
+      "document750": {
+        "offset": 164478,
+        "copy": {}
+      },
+      "document7A0": {
+        "offset": 164542,
+        "copy": {}
+      }
+    },
+    "variants": {
+      "document": {
+        "selectors": [
+          0
+        ],
+        "base": "document750",
+        "patches": [
+          {
+            "rect": [
+              11,
+              0,
+              1,
+              3
+            ],
+            "palette": "border740"
+          },
+          {
+            "rect": [
+              1,
+              0,
+              9,
+              2
+            ],
+            "palette": "document7A0"
+          }
+        ]
+      },
+      "normal": {
+        "selectors": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          7
+        ],
+        "base": "normal750",
+        "patches": [
+          {
+            "rect": [
+              11,
+              0,
+              1,
+              3
+            ],
+            "palette": "border740"
+          }
+        ]
+      },
+      "calculator": {
+        "selectors": [
+          6
+        ],
+        "base": "border740",
+        "patches": []
+      }
+    },
+    "source_of_color": "Original PROGRAM.004 palettes plus code fixups, not RAM colors",
+    "limitations": [
+      "Rules bound to the documented menu/battle header paths, not all possible consumers of the same pixel data",
+      "Selector7 requires B000 mode and the C554-loaded status initialization path",
+      "Not an arbitrary-file palette inference algorithm"
+    ]
+  },
+  "exclusions": [
+    [
+      88388,
+      91952,
+      "font-01"
+    ],
+    [
+      91952,
+      106014,
+      "font-00"
+    ],
+    [
+      164748,
+      167620,
+      "text-and-boundary-data"
+    ],
+    [
+      167620,
+      184710,
+      "codebook-envelope"
+    ],
+    [
+      193596,
+      203928,
+      "embedded-517-text"
+    ],
+    [
+      228608,
+      253952,
+      "original-zero-tail"
+    ]
+  ],
+  "indexed_families": [
+    {
+      "name": "save-slot-labels",
+      "first_index": 54,
+      "count": 4,
+      "columns": 14,
+      "rows": 4,
+      "order": "row-major",
+      "palette": "save-active780",
+      "frame_reference_index": 54,
+      "frame_tiles": [0, 13, 14, 27, 28, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55],
+      "calls": [
+        "7E68 -> B684 / 8AAC -> BA44: CC50 loads source281BE, entry8=entry7",
+        "BAA2/BAC2 read primary55/54; BAB4/BAD4 -> D4E0: width14 height4 flag0",
+        "BA9C/BABE attr8000 normal state; disabled/mode2 can select790 (281DE), not a duplicate editable PNG",
+        "All four 56-tile payloads share 20 byte-identical border tiles in the 14x4 layout; exporter checks this invariant",
+        "54/55 caller layout and current A630 save-page palette checked; 56/57 source family matched, live consumer remains unverified"
+      ],
+      "labels": {"54": "P-TIME", "55": "NEW-DATA", "56": "empty-frame", "57": "NEW-DATA-small"}
+    },
+    {
+      "name": "save-delete-button",
+      "first_index": 58,
+      "count": 1,
+      "columns": 6,
+      "rows": 4,
+      "order": "row-major",
+      "palette": "save-active780",
+      "calls": [
+        "8AAC -> BA44 -> CC50; 8ABA -> BA60(mode1)",
+        "BB64 reads primary58; BB76 -> D4E0: width6 height4 flag0",
+        "BB5E selects attr8000 when enabled; disabled branch attr9000 shares pixels"
+      ],
+      "labels": {"58": "DELETE-GAME"}
+    },
+    {
+      "name": "battle-versus",
+      "first_index": 70,
+      "count": 1,
+      "columns": 6,
+      "rows": 4,
+      "order": "row-major",
+      "palette": "battle-summary780",
+      "calls": [
+        "926E -> CB78(0); 92AA reads primary70",
+        "92BC -> D4E0: stores 24x1 row-major strip at object(0,12), attr8000",
+        "5300/5314/5324/5336 -> 6074: four 6x1 map slices at object x=0,6,12,18 y=12 go to screen x=19 y=18,19,20,21",
+        "The four consecutive source groups form 6x4 row-major VS; each source tile appears once"
+      ],
+      "labels": {"70": "VS"}
+    },
+    {
+      "name": "battle-start-labels",
+      "first_index": 71,
+      "count": 6,
+      "columns_from_payload": true,
+      "rows": 7,
+      "order": "row-major",
+      "palette": "battle-start780",
+      "calls": [
+        "93A0 -> CB78(0x10); 93AE reads primary71 subgroup base1B6F4",
+        "93C0 -> D4E0 primary71 width14 height7 flag0 attr8000",
+        "93D8..93EE: selector0..2 chooses primary72..74, width4 height7",
+        "9406/941C -> D4E0: primary75 width16 height7, primary76 width10 height7",
+        "5366..53B8 -> 6074 displays those rectangles without changing source order",
+        "All six decoded payloads are complete seven-row tile rectangles; width comes from decoded length"
+      ],
+      "labels": {"71": "FIGHT", "72": "1", "73": "2", "74": "3", "75": "READY", "76": "GO"}
+    },
+    {
+      "name": "battle-knockout-labels",
+      "first_index": 77,
+      "count": 2,
+      "columns_from_payload": true,
+      "rows": 7,
+      "order": "row-major",
+      "palette": "battle-finish780",
+      "calls": [
+        "9434/944A pre-load primary77/78: width10/14 height7 flag0 attr8000",
+        "9542/95EA -> CB78(0x20) before display; 956C/9612 reload primary77/78 respectively",
+        "Seven-row family, width from complete decoded payload; display uses finish palette, not pre-load palette"
+      ],
+      "labels": {"77": "KO", "78": "WKO"}
+    },
+    {
+      "name": "battle-winner",
+      "first_index": 79,
+      "count": 1,
+      "columns": 18,
+      "rows": 4,
+      "order": "row-major",
+      "palette": "battle-summary780",
+      "calls": [
+        "96D0 -> CB78(0); 9718 reads primary79; 972A -> D4E0 width18 height4 flag0 attr8000",
+        "9AF2 -> CB78(0); 9B5C repeats primary79 with same layout"
+      ],
+      "labels": {"79": "WINNER"}
+    },
+    {
+      "name": "battle-results",
+      "first_index": 80,
+      "count": 1,
+      "columns": 12,
+      "rows": 12,
+      "order": "row-major",
+      "palette": "battle-summary780",
+      "calls": [
+        "96D0 -> CB78(0); 9746 reads primary79 subgroup+4 = primary80",
+        "9752 -> D4E0 width12 height12 flag0 attr8000, object origin(12,0)",
+        "Editable source results labels/digits sheet; live score values are separately drawn"
+      ],
+      "labels": {"80": "RESULTS"}
+    },
+    {
+      "name": "battle-captured",
+      "first_index": 81,
+      "count": 1,
+      "columns_from_payload": true,
+      "rows": 7,
+      "order": "row-major",
+      "palette": "battle-finish780",
+      "calls": [
+        "9C06 -> CB78(0x20); 9C14 reads primary81",
+        "9C26 -> D4E0 width24 height7 flag0 attr8000"
+      ],
+      "labels": {"81": "CAPTURED"}
+    },
+    {
+      "name": "option-labels",
+      "first_index": 59,
+      "count": 11,
+      "columns": 12,
+      "rows": 2,
+      "order": "row-major",
+      "palette": "option780",
+      "calls": [
+        "B1F4 -> CBFC: source27DFE, entry14=4, entry15=8000",
+        "B294/B300/B36C -> D4E0 -> 10094: width12 height2, flag0, attr8000",
+        "primary table subsets 1B6C4 (4 entries), 1B6D4 (3 entries), 1B6E0 (4 entries)"
+      ],
+      "labels": {
+        "59": "MESSAGE",
+        "60": "message-speed-0",
+        "61": "message-speed-1",
+        "62": "message-speed-2",
+        "63": "SOUND",
+        "64": "sound-0",
+        "65": "sound-1",
+        "66": "WINDOW",
+        "67": "window-dark",
+        "68": "window-normal",
+        "69": "window-bright"
+      }
+    }
+  ],
+  "index_binding_notes": {
+    "56": {
+      "state": "source-family-derived",
+      "source_layout": "14x4, full 56 tiles; 20 frame tiles equal caller-verified primary54/55; family normal palette281BE",
+      "consumer_binding": "unverified: B920/B970 copy12x4=48, conflicting with source family; B870 has no direct pointer or BRA/BSR reference found within004",
+      "palette_variants": "The candidate consumer uses attr8000/9000; CC50 and CCA4 provide alternate banks. Export selects the verified save-family normal palette only.",
+      "calls": ["B910/B960 -> primary56 via1B6B8", "B920/B970 -> D4E0 width12 height4 flag0"],
+      "next_capture": "Only if actual use is found: D4E0 source002B0C32; do not claim current A630 screenshot displays this entry"
+    },
+    "57": {
+      "state": "source-family-derived",
+      "source_layout": "14x4, full 56 tiles; 20 frame tiles equal caller-verified primary54/55; family normal palette281BE",
+      "consumer_binding": "unverified: B8FC/B952 copy12x4=48, conflicting with source family; B870 has no direct pointer or BRA/BSR reference found within004",
+      "palette_variants": "The candidate consumer uses attr8000/9000; CC50 and CCA4 provide alternate banks. Export selects the verified save-family normal palette only.",
+      "calls": ["B8EE/B942 -> primary57 via1B6BC", "B8FC/B952 -> D4E0 width12 height4 flag0"],
+      "next_capture": "Only if actual use is found: D4E0 source002B0D68. Source reads NEW DATA in a smaller font, not NO DATA. Current A630 displays primary55."
+    }
+  }
+}

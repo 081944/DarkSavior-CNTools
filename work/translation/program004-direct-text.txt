@@ -1,0 +1,4 @@
+# PROGRAM.004 fixed-address font-00 text
+[yes] @0x28EB0 len=6 | はい|是
+[no] @0x28EB6 len=8 | いいえ|否
+[opening_quote] @0x28EBE len=6 | 「|:
